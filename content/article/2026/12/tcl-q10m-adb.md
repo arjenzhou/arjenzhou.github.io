@@ -3,7 +3,7 @@ title: 'TCL Q10M 有线和无线 ADB 设置实测'
 date: '2026-12-08'
 categories:
     - Configuration
-draft: true
+draft: false
 ---
 
 我有一台 TCL Q10M，想用 ADB 调试一下。打开电视上的调试开关后，我用遥控器关机再开机，但接上 USB 后，`adb devices` 还是找不到电视。
